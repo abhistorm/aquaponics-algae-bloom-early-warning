@@ -1,0 +1,208 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "n_ponds": 180,
+  "season_days": 60,
+  "split_ponds": {
+    "train": 108,
+    "val": 36,
+    "test": 36
+  },
+  "windows": {
+    "train": 17922,
+    "val": 6133,
+    "test": 4892
+  },
+  "positive_rate": {
+    "train": 0.0503292043298739,
+    "val": 0.04320887004728518,
+    "test": 0.06991005723630417
+  },
+  "ponds_with_bloom": 91,
+  "mean_bloom_days_all_ponds": 14.780092592592593,
+  "operating_threshold_from_validation": 0.39843271568893257,
+  "validation_f1_at_threshold": 0.5880551301684533,
+  "test_metrics": {
+    "gradient-boosted stumps": {
+      "roc_auc": 0.9851719041192726,
+      "pr_auc": 0.8119805362612239,
+      "precision": 0.784452296819788,
+      "recall": 0.6491228070175439,
+      "f1": 0.7104
+    },
+    "logistic regression": {
+      "roc_auc": 0.9578555362765889,
+      "pr_auc": 0.7194383747611911
+    },
+    "chlorophyll level rule": {
+      "roc_auc": 0.9363267142214511,
+      "pr_auc": 0.49549061589823684
+    },
+    "chlorophyll growth rule": {
+      "roc_auc": 0.5851108540582225,
+      "pr_auc": 0.08208678061395625
+    }
+  },
+  "warning_lead_time_test": {
+    "n_onsets": 36,
+    "n_detected": 31,
+    "detection_rate": 0.8611111111111112,
+    "median_lead_h": 34.0,
+    "mean_lead_h": 46.806451612903224,
+    "leads_h": [
+      24,
+      118,
+      33,
+      21,
+      38,
+      46,
+      23,
+      62,
+      103,
+      63,
+      26,
+      118,
+      116,
+      54,
+      35,
+      4,
+      49,
+      17,
+      4,
+      100,
+      28,
+      24,
+      33,
+      79,
+      29,
+      19,
+      58,
+      34,
+      34,
+      41,
+      18
+    ],
+    "alert_points_per_pond_week": 0.9171296296296296,
+    "false_alert_points_per_pond_week": 0.19768518518518519
+  },
+  "interventions_test_ponds": {
+    "none": {
+      "mean_bloom_days": 21.315972222222225,
+      "median_bloom_days": 18.1875,
+      "mean_peak_algae_ug_l": 94.9421760236649,
+      "mean_min_do_mg_l": 2.2731152154025156,
+      "mean_cost_per_season": 0.0,
+      "mean_triggers_per_season": 0.0,
+      "mean_bloom_days_avoided_vs_none": 0.0,
+      "ponds_with_fewer_bloom_days": 0,
+      "cost_per_bloom_day_avoided": null
+    },
+    "shade": {
+      "mean_bloom_days": 15.070601851851855,
+      "median_bloom_days": 2.6458333333333335,
+      "mean_peak_algae_ug_l": 85.6013040160521,
+      "mean_min_do_mg_l": 2.242757719528784,
+      "mean_cost_per_season": 55.416666666666664,
+      "mean_triggers_per_season": 3.611111111111111,
+      "mean_bloom_days_avoided_vs_none": 6.24537037037037,
+      "ponds_with_fewer_bloom_days": 23,
+      "cost_per_bloom_day_avoided": 8.873239436619718
+    },
+    "feed_cut": {
+      "mean_bloom_days": 19.243055555555557,
+      "median_bloom_days": 13.6875,
+      "mean_peak_algae_ug_l": 89.41941307982225,
+      "mean_min_do_mg_l": 2.3893766006224535,
+      "mean_cost_per_season": 82.5,
+      "mean_triggers_per_season": 3.638888888888889,
+      "mean_bloom_days_avoided_vs_none": 2.072916666666666,
+      "ponds_with_fewer_bloom_days": 21,
+      "cost_per_bloom_day_avoided": 39.79899497487438
+    },
+    "exchange": {
+      "mean_bloom_days": 0.19560185185185183,
+      "median_bloom_days": 0.0,
+      "mean_peak_algae_ug_l": 63.560770836368306,
+      "mean_min_do_mg_l": 2.253923840526311,
+      "mean_cost_per_season": 75.125,
+      "mean_triggers_per_season": 2.2222222222222223,
+      "mean_bloom_days_avoided_vs_none": 21.120370370370374,
+      "ponds_with_fewer_bloom_days": 23,
+      "cost_per_bloom_day_avoided": 3.5569925471284516
+    },
+    "combined_model": {
+      "mean_bloom_days": 0.015046296296296295,
+      "median_bloom_days": 0.0,
+      "mean_peak_algae_ug_l": 62.681232651700576,
+      "mean_min_do_mg_l": 2.341906532903418,
+      "mean_cost_per_season": 133.92361111111111,
+      "mean_triggers_per_season": 1.8611111111111112,
+      "mean_bloom_days_avoided_vs_none": 21.30092592592593,
+      "ponds_with_fewer_bloom_days": 23,
+      "cost_per_bloom_day_avoided": 6.2872201695283625
+    },
+    "combined_rule": {
+      "mean_bloom_days": 0.0,
+      "median_bloom_days": 0.0,
+      "mean_peak_algae_ug_l": 41.22320439917971,
+      "mean_min_do_mg_l": 2.298365331979964,
+      "mean_cost_per_season": 188.15277777777777,
+      "mean_triggers_per_season": 2.5833333333333335,
+      "mean_bloom_days_avoided_vs_none": 21.315972222222225,
+      "ponds_with_fewer_bloom_days": 23,
+      "cost_per_bloom_day_avoided": 8.826844762990714
+    }
+  },
+  "top_features": [
+    {
+      "feature": "algae_mean24",
+      "importance": 0.2056881083530351
+    },
+    {
+      "feature": "algae_std96",
+      "importance": 0.09792261409384984
+    },
+    {
+      "feature": "nitrate_ammonia_ratio",
+      "importance": 0.09205604764742382
+    },
+    {
+      "feature": "algae_max24",
+      "importance": 0.051610137329218285
+    },
+    {
+      "feature": "temperature_min96",
+      "importance": 0.051205294928497666
+    },
+    {
+      "feature": "light_mean24",
+      "importance": 0.04822687973780188
+    },
+    {
+      "feature": "algae_min96",
+      "importance": 0.04499538969883741
+    },
+    {
+      "feature": "temperature_last",
+      "importance": 0.044734631554959256
+    },
+    {
+      "feature": "nitrate_max96",
+      "importance": 0.0427141231145558
+    },
+    {
+      "feature": "algae_last",
+      "importance": 0.041047677983360495
+    },
+    {
+      "feature": "dissolved_oxygen_mean96",
+      "importance": 0.02874661235609523
+    },
+    {
+      "feature": "algae_slope96",
+      "importance": 0.025270398025948753
+    }
+  ],
+  "n_stumps": 320,
+  "runtime_seconds": 202.0
+}
